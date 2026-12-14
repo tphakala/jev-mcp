@@ -3,8 +3,8 @@ module github.com/tphakala/jev-mcp
 go 1.27.0
 
 require (
-	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/google/jsonschema-go v0.4.4
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	// Ruleguard DSL backs the custom gocritic ruleguard matchers in rules/*.go.
 	// Those files carry the `ruleguard` build tag, so the normal toolchain never
 	// compiles them; `go mod tidy` still keeps the requirement because tidy
